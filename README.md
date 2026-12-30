@@ -1,4 +1,4 @@
-Hi, I'm Mohanakhayat! 👋
+Hi I'm Mohanakhayat
 
  Computer Engineering Student at Islamic Azad University, Tabriz
 
