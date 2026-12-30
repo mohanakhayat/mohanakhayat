@@ -10,10 +10,15 @@ Python
 a little about me
 
 🎂 Born in 2007 (December 22)
+
 🎓 Computer Engineering Student 
+
 👀Currently Learning Python & Computer Engineering
+
 🧁 Skilled in Pastry & Cake Decorating
+
 🏅 TTC Certified English Teacher
+
 Always Learning, Creating and Growing.
 
 My Goals
